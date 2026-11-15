@@ -2,10 +2,16 @@
  "program_code": "CF",
  "source": "NBER Corporate Finance program listing",
  "source_url": "https://www.nber.org/programs-projects/programs-working-groups/corporate-finance",
- "refreshed": "2026-11-02",
+ "refreshed": "2026-11-15",
  "coverage_through": "2026-11",
  "note": "Refreshed automatically by scripts/refresh_nber_cache.py from NBER's own program listing (the JSON feed behind the program page). data.nber.org blocks GitHub runners; this endpoint does not.",
  "papers": [
+  {
+   "wp": "w35985",
+   "issue_month": "2026-11",
+   "title": "Unconventional Monetary Policy and Deposit Retention",
+   "authors": "Philip Strahan & Tuo Yang"
+  },
   {
    "wp": "w35969",
    "issue_month": "2026-11",
@@ -319,5 +325,5 @@
    "authors": "Chen Lin, Eswar S. Prasad, Daniel Rabetti & Che Zhang"
   }
  ],
- "coverage_checked_through": "2026-11-02"
+ "coverage_checked_through": "2026-11-15"
 }
