@@ -2,10 +2,58 @@
  "program_code": "CF",
  "source": "NBER Corporate Finance program listing",
  "source_url": "https://www.nber.org/programs-projects/programs-working-groups/corporate-finance",
- "refreshed": "2026-11-15",
+ "refreshed": "2026-12-02",
  "coverage_through": "2026-11",
  "note": "Refreshed automatically by scripts/refresh_nber_cache.py from NBER's own program listing (the JSON feed behind the program page). data.nber.org blocks GitHub runners; this endpoint does not.",
  "papers": [
+  {
+   "wp": "w36067",
+   "issue_month": "2026-11",
+   "title": "Who Benefits from Remote Work?",
+   "authors": "Abhinav Gupta, Arpit Gupta & Elena Simintzi"
+  },
+  {
+   "wp": "w36057",
+   "issue_month": "2026-11",
+   "title": "CFOs Meet LLMs",
+   "authors": "John R. Graham, Campbell R. Harvey & Manish Jha"
+  },
+  {
+   "wp": "w36039",
+   "issue_month": "2026-11",
+   "title": "Democratizing Venture Capital: Tax Incentives and the Geographic Expansion of Startup Investing",
+   "authors": "Murillo Campello & Guilherme Junqueira"
+  },
+  {
+   "wp": "w36036",
+   "issue_month": "2026-11",
+   "title": "How Does Capital Flow To Poor Countries? Evidence from Venture Capital and Private Equity",
+   "authors": "Emanuele Colonnelli, Marcio Cruz, Josh Lerner, Mariana Pereira-Lopez & Yuanchang Wei"
+  },
+  {
+   "wp": "w36032",
+   "issue_month": "2026-11",
+   "title": "Clouds of Credit: Mapping the Financial Web Behind AI Compute",
+   "authors": "Stijn Van Nieuwerburgh & Zijin Su"
+  },
+  {
+   "wp": "w36011",
+   "issue_month": "2026-11",
+   "title": "Investment and Governance: Through The Lens of Sustainability",
+   "authors": "Jitendra Aswani & Roberto Rigobon"
+  },
+  {
+   "wp": "w36010",
+   "issue_month": "2026-11",
+   "title": "Gambling for Goals",
+   "authors": "Costas Arkolakis, Spencer Y. Kwon, Dominic Russel, Claire Shi & Hyunjoo Yang"
+  },
+  {
+   "wp": "w36009",
+   "issue_month": "2026-11",
+   "title": "Measuring the Impact of Impact Measurement",
+   "authors": "Emanuele Colonnelli, Timothy McQuade, Natalia Rigol & Benjamin N. Roth"
+  },
   {
    "wp": "w35985",
    "issue_month": "2026-11",
@@ -233,97 +281,7 @@
    "issue_month": "2026-08",
    "title": "Demand for Safety in the Crypto Ecosystem",
    "authors": "Murillo Campello, Angela Gallo, Lira Mota & Tammaro Terracciano"
-  },
-  {
-   "wp": "w35535",
-   "issue_month": "2026-07",
-   "title": "The Scientific Return of Biodiversity Conservation: Evidence from Fishing Bans Along the Yangtze River",
-   "authors": "Minhao Chen, Lin William Cong, Haoyu Gao, Andrew Karolyi & Hui Wang"
-  },
-  {
-   "wp": "w35528",
-   "issue_month": "2026-07",
-   "title": "Beliefs That Predict Returns and Beliefs That Attract Flows: Policy Insights and Sentiment Catering in Mutual Funds",
-   "authors": "Zhenyu Gao, Wei Xiong & Jian Yuan"
-  },
-  {
-   "wp": "w35527",
-   "issue_month": "2026-07",
-   "title": "From Field to Firm: College Sports and Early-Stage Career Choice",
-   "authors": "Paul Gompers, George Hu, Will Levinson & Sachin Srivastava"
-  },
-  {
-   "wp": "w35521",
-   "issue_month": "2026-07",
-   "title": "Profits and Social Impacts: Complements vs. Tradeoffs for Lenders in Three Countries",
-   "authors": "Susan Athey, Bruno Fava, Dean Karlan, Adam Osman & Jonathan Zinman"
-  },
-  {
-   "wp": "w35520",
-   "issue_month": "2026-07",
-   "title": "Retail Betting Markets",
-   "authors": "Scott R. Baker, Justin Balthrop, Mark J. Johnson, Jason D. Kotter & Kevin Pisciotta"
-  },
-  {
-   "wp": "w35519",
-   "issue_month": "2026-07",
-   "title": "Counterproductive Sustainable Investing: The Impact Elasticity of Brown and Green Firms",
-   "authors": "Samuel M. Hartzmark & Kelly Shue"
-  },
-  {
-   "wp": "w35516",
-   "issue_month": "2026-07",
-   "title": "The Price and Distributional Impact of Flood Risk Disclosure: Evidence from US Housing Platforms",
-   "authors": "Stephen B. Billings, Sophie Calder-Wang & Weiling Liu"
-  },
-  {
-   "wp": "w35513",
-   "issue_month": "2026-07",
-   "title": "Industry Distress Anomaly",
-   "authors": "Hui Chen, Winston Wei Dou, Hongye Guo & Yan Ji"
-  },
-  {
-   "wp": "w35508",
-   "issue_month": "2026-07",
-   "title": "Self-Fulfilling Credit Scores",
-   "authors": "Victor Duarte & Julia Fonseca"
-  },
-  {
-   "wp": "w35504",
-   "issue_month": "2026-07",
-   "title": "Bank Runs With and Without Bank Failure",
-   "authors": "Sergio A. Correia, Stephan Luck & Emil Verner"
-  },
-  {
-   "wp": "w35501",
-   "issue_month": "2026-07",
-   "title": "Human Capital in Venture Capital: Evidence From 100,000 Venture Capitalists",
-   "authors": "Blake Jackson & Ilya A. Strebulaev"
-  },
-  {
-   "wp": "w35488",
-   "issue_month": "2026-07",
-   "title": "Ambiguity vs. Risk in Investment Decisions: A Continuous Decomposition",
-   "authors": "Geoffrey Heal & Marcella Lucchetta"
-  },
-  {
-   "wp": "w35453",
-   "issue_month": "2026-07",
-   "title": "Financial Sanctions and the Global Payments Network",
-   "authors": "Gregor Matvos & Brent Neiman"
-  },
-  {
-   "wp": "w35418",
-   "issue_month": "2026-07",
-   "title": "Tax Incentives and Venture Capital Risk-Taking: Evidence from the QSBS Program",
-   "authors": "Murillo Campello & Guilherme Junqueira"
-  },
-  {
-   "wp": "w35412",
-   "issue_month": "2026-07",
-   "title": "Digital Safe Havens: The Economics of Tokenized Treasuries",
-   "authors": "Chen Lin, Eswar S. Prasad, Daniel Rabetti & Che Zhang"
   }
  ],
- "coverage_checked_through": "2026-11-15"
+ "coverage_checked_through": "2026-12-02"
 }
