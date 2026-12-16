@@ -1,0 +1,1017 @@
+{
+ "generated": "2026-12-16 01:50 UTC",
+ "window": {
+  "from": "2026-11-30",
+  "to": "2026-12-16"
+ },
+ "repo": "https://github.com/stathismag/cf-research-updates",
+ "journals": {
+  "JF": "Journal of Finance",
+  "JFE": "Journal of Financial Economics",
+  "RFS": "Review of Financial Studies",
+  "JFQA": "Journal of Financial and Quantitative Analysis",
+  "RoF": "Review of Finance",
+  "RCFS": "Review of Corporate Finance Studies",
+  "JCF": "Journal of Corporate Finance",
+  "FM": "Financial Management",
+  "JFI": "Journal of Financial Intermediation",
+  "JBF": "Journal of Banking & Finance",
+  "EFM": "European Financial Management",
+  "CGIR": "Corporate Governance: An International Review",
+  "JFM": "Journal of Financial Markets",
+  "MS": "Management Science"
+ },
+ "themes": {
+  "climate": {
+   "n": "Climate Uncertainty",
+   "d": "Policy, transition & physical climate risk",
+   "c": "#d9534f"
+  },
+  "bio": {
+   "n": "Biodiversity & Nature",
+   "d": "Nature loss, deforestation, water",
+   "c": "#2e8b57"
+  },
+  "cyber": {
+   "n": "Cybersecurity",
+   "d": "Breaches, ransomware, cyber governance",
+   "c": "#5b4bd6"
+  },
+  "crypto": {
+   "n": "Crypto & Digital Assets",
+   "d": "Tokenisation, stablecoins, DeFi",
+   "c": "#e08e0b"
+  },
+  "geo": {
+   "n": "Political Geography",
+   "d": "Geopolitics, elections, sanctions, borders",
+   "c": "#1f78b4"
+  },
+  "ai": {
+   "n": "AI & Technology",
+   "d": "Generative AI, automation, intangibles",
+   "c": "#b03a8a"
+  },
+  "supply": {
+   "n": "Supply Chains & Trade",
+   "d": "Reshoring, tariffs, fragmentation",
+   "c": "#6d5f4b"
+  },
+  "esg": {
+   "n": "ESG & Sustainability",
+   "d": "Sustainable finance, CSR, stakeholders",
+   "c": "#0e7c66"
+  }
+ },
+ "areas": [
+  "Capital Structure",
+  "Financing & IPOs",
+  "Payout Policy",
+  "M&A",
+  "Governance",
+  "Investment",
+  "Cash & Liquidity",
+  "Banking & Credit",
+  "Valuation"
+ ],
+ "pubs": [
+  {
+   "j": "MS",
+   "t": "Supporting Seniors: How Low-Income Elderly Individuals Respond to a Retirement Support Program",
+   "d": "2026-12-15",
+   "a": "Cash & Liquidity",
+   "th": [],
+   "au": "Sumit Agarwal, Wenlan Qian, Tianyue Ruan, Bernard Yeung",
+   "ab": "Longer life expectancy and insufficient savings expose individuals to financial vulnerability in older ages and prompt government support measures. We study the consumption, income, and housing responses to a government subsidy program for the low-income elderly population in Singapore. Using comprehensive, high-frequency transaction data, we estimate a marginal propensity to consume (MPC) out of the permanent income increases of 0.7 driven by precautionary savings and bequest motives. More liquidity-constrained recipients exhibit an MPC of one. We find no evidence of income substitution or other strategic behaviors. We discuss implications for program eligibility, payment frequency, and…",
+   "url": "https://doi.org/10.1287/mnsc.2024.05067",
+   "doi": "10.1287/mnsc.2024.05067"
+  },
+  {
+   "j": "MS",
+   "t": "Fractional Ownership and Copyright Licensing: Evidence from the Music Industry",
+   "d": "2026-12-15",
+   "a": "Governance",
+   "th": [],
+   "au": "El Hadi Caoui, Alberto Galasso",
+   "ab": "Creative content is often the product of collaboration, which may lead to fractional ownership of intellectual property. We study the effect of fractional ownership on the licensing of copyrighted material and its reuse. To do so, we compile new data on the copyright ownership structure of songs and their licensing for use in movies. We document that fractional song ownership has increased substantially: the mean number of songwriters and publishers per song has tripled between 1958 and 2021. We show that, conditional on a rich set of controls, greater fractionalization is associated with lower likelihood of licensing. We leverage Sony’s acquisition of EMI Music Publishing in 2012 to obtain…",
+   "url": "https://doi.org/10.1287/mnsc.2024.08410",
+   "doi": "10.1287/mnsc.2024.08410"
+  },
+  {
+   "j": "JFQA",
+   "t": "Hiding in Plain Sight: The Global Implications of Manager Disclosure",
+   "d": "2026-12-15",
+   "a": "Governance",
+   "th": [],
+   "au": "Richard B. Evans, Miguel Ferreira, Michael Young",
+   "ab": "We examine global variation in the disclosure of mutual fund manager identities using a comprehensive sample. Eleven percent of mutual funds do not disclose their management teams. Anonymously managed funds underperform those with named managers and are less likely to deviate from their benchmarks. Exploiting changes in SEC disclosure regulations, performance comparisons of anonymous twin funds, and allocation of anonymous managers within fund families, we find that underperformance reflects both lower effort by skilled managers who remain anonymous and the concealment of less skilled managers. Our findings highlight disclosure as a critical mechanism for aligning incentives and improving…",
+   "url": "https://doi.org/10.1017/s0022109026103342",
+   "doi": "10.1017/s0022109026103342"
+  },
+  {
+   "j": "JFE",
+   "t": "Monetary policy transmission through cross-selling banks",
+   "d": "2026-12-15",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Christoph Basten, Ragnar Juelsrud",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104418",
+   "doi": "10.1016/j.jfineco.2026.104418"
+  },
+  {
+   "j": "JCF",
+   "t": "Corporate social responsibility and firm survival",
+   "d": "2026-12-15",
+   "a": "General",
+   "th": [
+    "esg"
+   ],
+   "au": "Thomas J. Chemmanur, Dimitrios Gounopoulos, Panagiotis Koutroumpis, Yu Zhang",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103129",
+   "doi": "10.1016/j.jcorpfin.2026.103129"
+  },
+  {
+   "j": "JCF",
+   "t": "Credit without collateral: Firm size and debt structure",
+   "d": "2026-12-15",
+   "a": "Capital Structure",
+   "th": [],
+   "au": "Beatriz González, Andrea Sy",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103118",
+   "doi": "10.1016/j.jcorpfin.2026.103118"
+  },
+  {
+   "j": "EFM",
+   "t": "Learning to Navigate? Macroeconomic Uncertainty and Managerial Learning",
+   "d": "2026-12-15",
+   "a": "Investment",
+   "th": [],
+   "au": "Yifan Jiang, Tianhao Wan, Gang Xiao, Tianna Yang",
+   "ab": "Macroeconomic uncertainty widens managers' knowledge gaps and strengthens their incentives to learn from stock prices. Consistent with this learning channel, we find that macroeconomic uncertainty is associated with a significantly larger investment– sensitivity. We exploit S&P 500 index additions as a quasi‐natural experiment that reduces stock price informativeness and find that the relation weakens following index inclusion. When macroeconomic uncertainty is high, managers of firms with more informative stock prices make more accurate forecasts, and the increase in investment‐ sensitivity is stronger among these firms. Managers pay greater attention to stock‐market information as…",
+   "url": "https://doi.org/10.1111/eufm.70103",
+   "doi": "10.1111/eufm.70103"
+  },
+  {
+   "j": "MS",
+   "t": "Nonprofit Organization Boards as Platforms for Political Connections: Evidence from a Quasi-Natural Experiment",
+   "d": "2026-12-14",
+   "a": "Governance",
+   "th": [
+    "geo"
+   ],
+   "au": "Wei Shi, Jiangyan Li, Pengdong Zhang, Yue Pan",
+   "ab": "We reveal a novel avenue of corporate political strategy by exploring whether firm executives leverage directorships at nonprofit organizations (NPOs) to cultivate political connections. When regulatory constraints limit firms from building overt political connections, they might turn to more opaque channels to re-establish them. Using China’s “Rule 18” anticorruption initiative as our research context, we find that executives from firms that lose political directors on corporate boards are more likely to hold directorships on NPO boards with government officials. These postshock appointments are more likely to occur in NPOs that offer greater opportunities for interaction or have lower…",
+   "url": "https://doi.org/10.1287/mnsc.2023.03103",
+   "doi": "10.1287/mnsc.2023.03103"
+  },
+  {
+   "j": "MS",
+   "t": "Can Banning AI-Generated Content Save User-Generated Q&A Platforms?",
+   "d": "2026-12-14",
+   "a": "General",
+   "th": [
+    "bio",
+    "ai"
+   ],
+   "au": "Xiaoxiao Wang, Jinyang Zheng",
+   "ab": "The rapid diffusion of generative artificial intelligence (GenAI), exemplified by ChatGPT, has prompted many online content platforms, especially question-and-answer (Q&A) communities, to restrict AI-generated content (AIGC). Yet the ecosystem-level consequences of such interventions remain poorly understood, in part because GenAI reshapes platform activity through multiple channels. We develop a conceptual framework that distinguishes between an internal channel, through which GenAI augments and democratizes within-platform content production, and an external channel, through which users substitute toward off-platform AI services. Whereas GenAI’s introduction activates both channels, an…",
+   "url": "https://doi.org/10.1287/mnsc.2024.05263",
+   "doi": "10.1287/mnsc.2024.05263"
+  },
+  {
+   "j": "MS",
+   "t": "Consumers’ Reactions to Corporate ESG Performance: Evidence from Store Visits",
+   "d": "2026-12-14",
+   "a": "General",
+   "th": [
+    "climate",
+    "esg"
+   ],
+   "au": "Tinghua Duan, Frank Weikai Li, Roni Michaely",
+   "ab": "We investigate end consumers’ attitudes toward firms’ ESG behavior, and the ability of consumers to affect firms’ ESG policies, using microlevel data. We find that consumers care about firms’ approach toward ESG, and consumers’ behavior can impact firms’ attitudes. Further, the reduction in store visits after ESG incidents is more evident for ESG-conscious consumers, such as those living in democratic counties, counties with a higher fraction of educated and younger residents, and counties where the majority of residents express concern about climate change. Online shopping interest data yields similar results. Using abnormally hot temperature as a shock to residents’ awareness of…",
+   "url": "https://doi.org/10.1287/mnsc.2024.04803",
+   "doi": "10.1287/mnsc.2024.04803"
+  },
+  {
+   "j": "MS",
+   "t": "Strategic Implications of Firm Corporate Social Responsibility Preferences",
+   "d": "2026-12-14",
+   "a": "General",
+   "th": [
+    "climate",
+    "esg"
+   ],
+   "au": "Lukas Großmann, Roman Inderst, Eftichios S. Sartzetakis",
+   "ab": "Growing evidence suggests that markets are increasingly shaped by consumer and corporate preferences for more sustainable outcomes. We develop a model in which firms can reduce emissions by choosing a cleaner production technology and examine how different types of firms’ corporate social responsibility (CSR) preferences affect pricing and abatement decisions. When CSR concerns are narrowly tied to a firm’s own emission reductions, this softens price competition and steers demand to the potentially more polluting rival. Such leakage can more than offset the firm’s own abatement. Broader CSR preferences tied to industry-wide emissions can lead to more aggressive pricing, inducing even purely…",
+   "url": "https://doi.org/10.1287/mnsc.2025.03652",
+   "doi": "10.1287/mnsc.2025.03652"
+  },
+  {
+   "j": "JBF",
+   "t": "Bitcoin as digital gold? Examining financial flights through mutually exciting jumps",
+   "d": "2026-12-14",
+   "a": "General",
+   "th": [
+    "crypto"
+   ],
+   "au": "Baptiste Perez Riaza, Jean-Yves Gnabo",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107892",
+   "doi": "10.1016/j.jbankfin.2026.107892"
+  },
+  {
+   "j": "JBF",
+   "t": "Credit risk in foreign and local currency: Priority rules and correlations",
+   "d": "2026-12-14",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Turalay Kenc, Yerkin Kitapbayev, Emrah Ismail Cevik",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107873",
+   "doi": "10.1016/j.jbankfin.2026.107873"
+  },
+  {
+   "j": "JF",
+   "t": "Demand in the Option Market and the Pricing Kernel",
+   "d": "2026-12-12",
+   "a": "General",
+   "th": [],
+   "au": "CAIO ALMEIDA, GUSTAVO FREIRE",
+   "ab": "We show that net demand in the S&P 500 option market is fundamental to explain empirical puzzles related to the pricing kernel and its shape. When public investors (nonmarket makers) are exposed to variance risk by net‐selling options, the pricing kernel is U‐shaped, expected option returns are low, and the variance risk premium is high. Conversely, when public investors are protected against variance risk by net‐buying options, the pricing kernel is decreasing in market returns, expected option returns are high, and the variance risk premium is low. Our findings support equilibrium models with heterogeneous agents in which options are nonredundant.",
+   "url": "https://doi.org/10.1111/jofi.70101",
+   "doi": "10.1111/jofi.70101"
+  },
+  {
+   "j": "JCF",
+   "t": "The redistribution of bank risk in an aging economy",
+   "d": "2026-12-12",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Shuangjian Li, Guoqiang Tian, Yangyang Zhang",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103128",
+   "doi": "10.1016/j.jcorpfin.2026.103128"
+  },
+  {
+   "j": "RFS",
+   "t": "Household Responses to Phantom Riches",
+   "d": "2026-12-11",
+   "a": "Investment",
+   "th": [],
+   "au": "Samuli Knüpfer, Ville Rantala, Erkki Vihriälä, Petra Vokata",
+   "ab": "We study the consequences of investment fraud victimization using unique administrative data on Ponzi scheme investors. A matched control event-study design shows that the victims experience a 6% annual labor income loss. Income first declines when an investor joins the scheme, consistent with distorted beliefs lowering labor supply. The scheme’s collapse triggers a further decrease, which we attribute to financial stress. Investors also face higher indebtedness and tilt their portfolios away from delegated investments. The income loss persists in the long run, equals twice the direct investment loss, and substantially adds to the social cost of fraud. (JEL G11, G40, G51, J22)",
+   "url": "https://doi.org/10.1093/rfs/hhag110",
+   "doi": "10.1093/rfs/hhag110"
+  },
+  {
+   "j": "JFQA",
+   "t": "Machine Forecast Disagreement in the Cryptocurrency Market",
+   "d": "2026-12-11",
+   "a": "General",
+   "th": [
+    "crypto",
+    "ai"
+   ],
+   "au": "Gang Chu, Dehua Shen, Zhaobo Zhu",
+   "ab": "This article uses machine learning models to construct a crypto-level measure of simulated investor belief disagreement, termed machine forecast disagreement (MFD), for cryptocurrencies. Simulated investors use their individual models and a common data information set to form their individual return forecasts. Consistent with Miller’s argument, we find a significantly negative relation between MFD and future cryptocurrency returns in the cross section. Past return variables are the top drivers of MFD, suggesting that disagreement is strongly associated with information contained in past returns. Moreover, the negative MFD–return relation is stronger for cryptocurrencies with larger…",
+   "url": "https://doi.org/10.1017/s0022109026103408",
+   "doi": "10.1017/s0022109026103408"
+  },
+  {
+   "j": "JFQA",
+   "t": "Power Tussle: Hedge Fund Activists and Short Sellers",
+   "d": "2026-12-11",
+   "a": "Governance",
+   "th": [],
+   "au": "Tao Li, Pedro A. C. Saffi, Daheng Yang",
+   "ab": "We study interactions between activist hedge funds and large short sellers using European data on activist campaigns and mandatory disclosures of large short positions. Large short sellers are associated with a 21% higher likelihood of activist targeting, higher campaign success, and profitability. Using the EU’s 2012 harmonization of short-position disclosure rules as an exogenous shock, we find causal evidence that the regulatory change affected activist targeting. Our evidence is consistent with an information channel: only hedge fund short sellers predict targeting, and the effects are amplified by information aggregation and disclosure novelty. Evidence on bargaining and cost channels…",
+   "url": "https://doi.org/10.1017/s0022109026103445",
+   "doi": "10.1017/s0022109026103445"
+  },
+  {
+   "j": "RFS",
+   "t": "The China-U.S. Equity Valuation Gap",
+   "d": "2026-12-10",
+   "a": "Governance",
+   "th": [],
+   "au": "Geert Bekaert, Shuojia Ke, Xue Wang, Xiaoyan Zhang",
+   "ab": "The Chinese earnings yield differential relative to U.S. switches from negative to positive around 2009. This aggregate shift masks substantial cross-sectoral variation. Changes in sectoral composition and growth expectations are not important determinants of the variation in China-U.S. valuation differentials. Instead, the key contributors are the cross-sectional and temporal variation in financial openness and ownership structure in China. Financial openness improves the information environment and reduces investor disagreement in China. Ownership structure affects valuation, partly through operating efficiency and speculative trading, whereas the corporate governance channel appears to…",
+   "url": "https://doi.org/10.1093/rfs/hhag108",
+   "doi": "10.1093/rfs/hhag108"
+  },
+  {
+   "j": "JFQA",
+   "t": "Managerial Incentives and Share Repurchase Decisions: Evidence from Global Board Reforms",
+   "d": "2026-12-10",
+   "a": "Governance",
+   "th": [],
+   "au": "Paul Brockman, Donglai Ning, Yukihiro Yasuda",
+   "ab": "",
+   "url": "https://doi.org/10.1017/s0022109026103627",
+   "doi": "10.1017/s0022109026103627"
+  },
+  {
+   "j": "JFQA",
+   "t": "Pre-IPO Analyst Coverage: Information Production or Hype?",
+   "d": "2026-12-10",
+   "a": "Financing & IPOs",
+   "th": [],
+   "au": "Chunxin Jia, Ruichang Lu, Jay R. Ritter, Zhen Xie, Donghang Zhang",
+   "ab": "",
+   "url": "https://doi.org/10.1017/s0022109026103585",
+   "doi": "10.1017/s0022109026103585"
+  },
+  {
+   "j": "JFQA",
+   "t": "NGO Activism: Exposure vs. Influence",
+   "d": "2026-12-10",
+   "a": "Governance",
+   "th": [],
+   "au": "Michele Fioretti, Victor Saint-Jean, Simon C. Smith",
+   "ab": "",
+   "url": "https://doi.org/10.1017/s002210902610355x",
+   "doi": "10.1017/s002210902610355x"
+  },
+  {
+   "j": "JFQA",
+   "t": "Production-Based Option Pricing",
+   "d": "2026-12-10",
+   "a": "General",
+   "th": [],
+   "au": "Andrea Gamba, Alessio Saretto",
+   "ab": "",
+   "url": "https://doi.org/10.1017/s0022109026103561",
+   "doi": "10.1017/s0022109026103561"
+  },
+  {
+   "j": "JFQA",
+   "t": "Voting Rationales",
+   "d": "2026-12-10",
+   "a": "General",
+   "th": [],
+   "au": "Roni Michaely, Silvina Rubio, Irene Yi",
+   "ab": "",
+   "url": "https://doi.org/10.1017/s0022109026103573",
+   "doi": "10.1017/s0022109026103573"
+  },
+  {
+   "j": "JFE",
+   "t": "The mortgage credit channel of macroeconomic transmission",
+   "d": "2026-12-10",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Daniel L. Greenwald",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104415",
+   "doi": "10.1016/j.jfineco.2026.104415"
+  },
+  {
+   "j": "JF",
+   "t": "Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought",
+   "d": "2026-12-10",
+   "a": "Banking & Credit",
+   "th": [
+    "climate"
+   ],
+   "au": "RAGHURAM G. RAJAN, RODNEY RAMCHARAN",
+   "ab": "The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population decline, both in the short term and long term. The results suggest that enhancing local access to finance can help communities adapt to large adverse climatic shocks, mitigating outmigration.",
+   "url": "https://doi.org/10.1111/jofi.70103",
+   "doi": "10.1111/jofi.70103"
+  },
+  {
+   "j": "JF",
+   "t": "Carbon Offsets: Decarbonization or Transition‐Washing?",
+   "d": "2026-12-10",
+   "a": "Governance",
+   "th": [
+    "climate",
+    "esg"
+   ],
+   "au": "SEHOON KIM, TAO LI, YANBIN WU",
+   "ab": "Using rich hand‐collected data, we examine how firms use carbon offset credits issued by third‐party developers to claim emission reductions. Guided by a conceptual framework, we show that following an exogenous ESG rating downgrade, firms facing greater internal abatement costs, including those with lower emissions, retire more carbon offsets rather than decarbonize in‐house. Firms that lack climate‐related governance mechanisms or face limited external scrutiny of climate claims strategically retire larger quantities of low‐quality, inexpensive offsets. Our findings are consistent with offsets being used to outsource transition efforts as well as with the strategic use of offsets for…",
+   "url": "https://doi.org/10.1111/jofi.70108",
+   "doi": "10.1111/jofi.70108"
+  },
+  {
+   "j": "JBF",
+   "t": "Non-fundamental expectations and asset growth factor timing",
+   "d": "2026-12-10",
+   "a": "General",
+   "th": [],
+   "au": "Yue Ji, Dan Luo",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107882",
+   "doi": "10.1016/j.jbankfin.2026.107882"
+  },
+  {
+   "j": "RFS",
+   "t": "U.S. Interest Rate Surprises and Currency Returns",
+   "d": "2026-12-09",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Juan Antolin-Diaz, Gino Cenedese, Shangqi Han, Lucio Sarno",
+   "ab": "Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive average excess returns, which are especially large on FOMC days and remain significant even after…",
+   "url": "https://doi.org/10.1093/rfs/hhag109",
+   "doi": "10.1093/rfs/hhag109"
+  },
+  {
+   "j": "RFS",
+   "t": "Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies",
+   "d": "2026-12-09",
+   "a": "Governance",
+   "th": [],
+   "au": "Antoinette Schoar, Yang Sun",
+   "ab": "Using a randomized controlled trial, we examine the demand side of financial advice: how do retail investors assess and update beliefs if the advice either aligns with or contradicts their priors. We compare advice narratives emphasizing passive versus active strategies. Participants rate advice higher that aligns with their priors, but update beliefs toward the advice they received. Responses are heterogeneous: Financially literate subjects react positively to passive strategies and reject active strategies. Less literate subjects respond symmetrically to both. Subjects with higher self-assessed literacy are harder to convince of opposing advice. Finally, misaligned advisor incentives…",
+   "url": "https://doi.org/10.1093/rfs/hhag104",
+   "doi": "10.1093/rfs/hhag104"
+  },
+  {
+   "j": "JFQA",
+   "t": "Measuring Local Climate Change Attention: Does It Affect Households and Firms?",
+   "d": "2026-12-09",
+   "a": "Governance",
+   "th": [
+    "climate",
+    "esg"
+   ],
+   "au": "Leonard Kostovetsky, Lin Peng, Christopher Rauh, Muhammed Yönaç",
+   "ab": "We develop a novel, high-frequency measure of local climate change attention based on a comprehensive data set covering over 5,000 U.S. newspapers across all major population centers. Heightened attention significantly increases household investment in green ETFs and purchases of flood insurance, prompts local firms to discuss climate risk more frequently, and improves firms’ environmental performance. Our measure captures substantial spatial and temporal variation associated with local demographics, social media, and environmental events, and it reflects variation from newspaper ownership and peer attention. By contrast, a widely used existing climate attention measure shows no significant…",
+   "url": "https://doi.org/10.1017/s0022109026103433",
+   "doi": "10.1017/s0022109026103433"
+  },
+  {
+   "j": "JFI",
+   "t": "The role of CDS in stock market efficiency",
+   "d": "2026-12-09",
+   "a": "General",
+   "th": [],
+   "au": "Alexandre Rubesam, Paul Zimmermann",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jfi.2026.101239",
+   "doi": "10.1016/j.jfi.2026.101239"
+  },
+  {
+   "j": "JF",
+   "t": "Eliciting Expectations",
+   "d": "2026-12-09",
+   "a": "General",
+   "th": [],
+   "au": "SAMUEL M. HARTZMARK, ABIGAIL B. SUSSMAN",
+   "ab": "We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers…",
+   "url": "https://doi.org/10.1111/jofi.70109",
+   "doi": "10.1111/jofi.70109"
+  },
+  {
+   "j": "JBF",
+   "t": "When does local disaster exposure affect bank credit? Evidence from a disaster-prone economy",
+   "d": "2026-12-09",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Graha Yudha",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107890",
+   "doi": "10.1016/j.jbankfin.2026.107890"
+  },
+  {
+   "j": "JBF",
+   "t": "Owner gender and the owner–employee pay gap",
+   "d": "2026-12-09",
+   "a": "General",
+   "th": [],
+   "au": "Manthos D. Delis, Iftekhar Hasan, Maria Iosifidi, Panagiotis N. Politsidis, Anthony Saunders",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107897",
+   "doi": "10.1016/j.jbankfin.2026.107897"
+  },
+  {
+   "j": "CGIR",
+   "t": "When Political Risk Lingers: Firm‐Level Political Risk and CEO Dismissal",
+   "d": "2026-12-09",
+   "a": "Governance",
+   "th": [
+    "geo"
+   ],
+   "au": "Anamika Datta, Jihae You",
+   "ab": "Research Issue In contemporary political economies, corporate boards increasingly rely on CEOs who can navigate pressures arising outside traditional market competition. We examine whether persistent firm‐level political risk (FLPR) influences the likelihood of CEO dismissal. Research Findings Using data from S&P 1500 US firms between 2009 and 2020, we find that persistent FLPR significantly increases CEO dismissal likelihood, after accounting for firm performance and standard governance factors. This effect is weaker when firms exhibit strong performance and operate in highly regulated industries. Theoretical Implications The study extends CEO‐dismissal literature by identifying persistent…",
+   "url": "https://doi.org/10.1111/corg.70083",
+   "doi": "10.1111/corg.70083"
+  },
+  {
+   "j": "RFS",
+   "t": "Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times",
+   "d": "2026-12-08",
+   "a": "Capital Structure",
+   "th": [
+    "supply"
+   ],
+   "au": "Andrea Fabiani, Martha López Piñeros, José-Luis Peydró, Paul Soto",
+   "ab": "We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, capital…",
+   "url": "https://doi.org/10.1093/rfs/hhag107",
+   "doi": "10.1093/rfs/hhag107"
+  },
+  {
+   "j": "MS",
+   "t": "Domestic Climate Policy and Cross-Border Lending",
+   "d": "2026-12-08",
+   "a": "Banking & Credit",
+   "th": [
+    "climate",
+    "geo"
+   ],
+   "au": "Emanuela Benincasa, Gazi Kabaş, Steven Ongena",
+   "ab": "We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to exploit the lack of global coordination in climate policies. This paper was accepted by Caroline…",
+   "url": "https://doi.org/10.1287/mnsc.2025.03376",
+   "doi": "10.1287/mnsc.2025.03376"
+  },
+  {
+   "j": "MS",
+   "t": "Approximating Choice Data by Discrete Choice Models",
+   "d": "2026-12-08",
+   "a": "M&A",
+   "th": [
+    "ai"
+   ],
+   "au": "Haoge Chang, Yusuke Narita, Kota Saito",
+   "ab": "Random-coefficient discrete choice models, including mixed logit, are commonly used in empirical choice analysis for their ability to capture rich substitution patterns with applications in demand prediction, revenue management, and merger analysis. We ask when these models are sufficiently flexible to approximate any nonparametric random utility model arbitrarily well across choice sets. We show that the necessary and sufficient condition is the affine independence of the characteristic vectors. When the condition fails, we identify strict preference rankings that are difficult to approximate and propose algorithms to quantify the resulting approximation error. Applying the framework to a…",
+   "url": "https://doi.org/10.1287/mnsc.2025.01286",
+   "doi": "10.1287/mnsc.2025.01286"
+  },
+  {
+   "j": "JFM",
+   "t": "Price limits and the anomalous discount in Chinese stock index futures",
+   "d": "2026-12-08",
+   "a": "General",
+   "th": [],
+   "au": "Xindong Cheng, Yuan Zhang, Hang Zhou",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.finmar.2026.101105",
+   "doi": "10.1016/j.finmar.2026.101105"
+  },
+  {
+   "j": "JBF",
+   "t": "Does Stronger Trade Secret Protection Benefit Workers? Quasi-Experimental Evidence from China",
+   "d": "2026-12-08",
+   "a": "General",
+   "th": [],
+   "au": "He Gao, Zhangxin (Frank) Liu",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107896",
+   "doi": "10.1016/j.jbankfin.2026.107896"
+  },
+  {
+   "j": "JBF",
+   "t": "The greenness of European green bonds",
+   "d": "2026-12-08",
+   "a": "Capital Structure",
+   "th": [
+    "climate",
+    "esg"
+   ],
+   "au": "Paola Galfrascoli, Gianna Serafina Monti, Elisa Ossola",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107878",
+   "doi": "10.1016/j.jbankfin.2026.107878"
+  },
+  {
+   "j": "JBF",
+   "t": "Realized Trading Returns and Institutional Selling Around Financial Report Announcements",
+   "d": "2026-12-08",
+   "a": "General",
+   "th": [],
+   "au": "Chia-I Huang, Hong-Gia Huang, Wei-Che Tsai, Min-Teh Yu",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107893",
+   "doi": "10.1016/j.jbankfin.2026.107893"
+  },
+  {
+   "j": "EFM",
+   "t": "Strategic Trading With Relative Performance Concerns",
+   "d": "2026-12-08",
+   "a": "Cash & Liquidity",
+   "th": [],
+   "au": "Youcheng Lou, Hongzhao Yang",
+   "ab": "We examine how relative performance concerns affect trading, information acquisition, and market quality in a Kyle‐type model. Stronger concerns raise trading intensity, price informativeness, and liquidity, but reduce trader expected utility. With endogenous information, they trigger an arms race, raising signal precision and informativeness but lowering expected utility. Liquidity effects depend on noise trading variance. We analyze a constrained benchmark for the aggregate net surplus of informed traders, heterogeneous costs, and correlated signals with two exogenously informed traders. The results show that individual efforts to outperform peers intensify costly strategic competition,…",
+   "url": "https://doi.org/10.1111/eufm.70113",
+   "doi": "10.1111/eufm.70113"
+  },
+  {
+   "j": "CGIR",
+   "t": "The Effect of Online Misinformation Governance on Stock Price Informativeness: Evidence From China",
+   "d": "2026-12-08",
+   "a": "Governance",
+   "th": [],
+   "au": "Zhongyang Wang, Shiyu Li, Meng Yuan, Wanxin Feng",
+   "ab": "Research Question/Issue This study examines whether online misinformation governance enhances stock price informativeness by exploiting the rollout of provincial Internet Illegal and Harmful Information Reporting Platforms (IIHIRP) across China as a quasi‐experiment in a staggered difference‐in‐differences (DID) design. Research Findings/Insights We find that firms headquartered in provinces that have implemented the IIHIRP exhibit significantly lower stock price synchronicity, implying that stock prices incorporate more firm‐specific information. Mechanism tests show that firms increase the disclosure of forward‐looking and risk information while relying less on income‐decreasing…",
+   "url": "https://doi.org/10.1111/corg.70081",
+   "doi": "10.1111/corg.70081"
+  },
+  {
+   "j": "MS",
+   "t": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+   "d": "2026-12-07",
+   "a": "Investment",
+   "th": [
+    "ai"
+   ],
+   "au": "Jacqueline N. Lane, Léonard Boussioux, Charles Ayoubi, Ying Hao Chen, Camila Lin, Rebecca Spens, Pooja Wagh, Pei-Hsin Wang",
+   "ab": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence…",
+   "url": "https://doi.org/10.1287/mnsc.2024.07984",
+   "doi": "10.1287/mnsc.2024.07984"
+  },
+  {
+   "j": "MS",
+   "t": "Capturing Firm Economic Events",
+   "d": "2026-12-07",
+   "a": "Governance",
+   "th": [],
+   "au": "Khrystyna Bochkay, Roman Chychyla, Anthony Joffre, Jake Krupa",
+   "ab": "A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty.…",
+   "url": "https://doi.org/10.1287/mnsc.2024.06088",
+   "doi": "10.1287/mnsc.2024.06088"
+  },
+  {
+   "j": "JBF",
+   "t": "Stock market risk premia: The perspective of financial analysts",
+   "d": "2026-12-07",
+   "a": "General",
+   "th": [],
+   "au": "Pascal Büsing, Hannes Mohrschladt",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107877",
+   "doi": "10.1016/j.jbankfin.2026.107877"
+  },
+  {
+   "j": "JCF",
+   "t": "How judicial specialization affects the cost of equity? Evidence from China's financial courts",
+   "d": "2026-12-06",
+   "a": "Valuation",
+   "th": [],
+   "au": "Xiaoyan Huo, Qiyue Sun, Lanqi Huang, Fei Guo",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103127",
+   "doi": "10.1016/j.jcorpfin.2026.103127"
+  },
+  {
+   "j": "JCF",
+   "t": "Fiscal incentives and corporate investment: An Euler equation approach with evidence from the CHIPS Act",
+   "d": "2026-12-05",
+   "a": "Governance",
+   "th": [],
+   "au": "Meghana Vaidya, Vaibhav Keshav",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103113",
+   "doi": "10.1016/j.jcorpfin.2026.103113"
+  },
+  {
+   "j": "JBF",
+   "t": "Internationalization and Corporate Debt Structure: Evidence from U.S. Multinational Firms",
+   "d": "2026-12-05",
+   "a": "Capital Structure",
+   "th": [],
+   "au": "Sadok El Ghoul, Omrane Guedhami, Xinya Yu, Xiaolan Zheng",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107881",
+   "doi": "10.1016/j.jbankfin.2026.107881"
+  },
+  {
+   "j": "JFQA",
+   "t": "Corporate Bond Momentum Revisited",
+   "d": "2026-12-04",
+   "a": "Capital Structure",
+   "th": [],
+   "au": "Lifang Li",
+   "ab": "",
+   "url": "https://doi.org/10.1017/s0022109026103597",
+   "doi": "10.1017/s0022109026103597"
+  },
+  {
+   "j": "JF",
+   "t": "Higher‐Moment Risk",
+   "d": "2026-12-04",
+   "a": "Valuation",
+   "th": [],
+   "au": "NIELS JOACHIM GORMSEN, CHRISTIAN SKOV JENSEN",
+   "ab": "We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.",
+   "url": "https://doi.org/10.1111/jofi.70107",
+   "doi": "10.1111/jofi.70107"
+  },
+  {
+   "j": "JBF",
+   "t": "Social media attention under opacity: Information acquisition and crash risk in OTC markets",
+   "d": "2026-12-04",
+   "a": "M&A",
+   "th": [],
+   "au": "Sihan Zhang",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107876",
+   "doi": "10.1016/j.jbankfin.2026.107876"
+  },
+  {
+   "j": "RoF",
+   "t": "A Model of Monetary Singleness",
+   "d": "2026-12-03",
+   "a": "Investment",
+   "th": [],
+   "au": "Benjamin Hemingway",
+   "ab": "New forms of private digital money raise questions about monetary singleness, whereby different forms of money are valued at par and can be used regardless of issuer. This paper develops a three-period banking model in which issuers choose their liabilities’ repayment baskets and transferability. The model shows that par valuation is neither necessary nor sufficient for efficient investment. Even within a common nominal currency, differences between repayment promises and issuer resources create settlement burdens that constrain investment as they increase, leading to transfer fees and eventually preventing payments using another issuer’s liabilities. Coordination on a shared unit of…",
+   "url": "https://doi.org/10.1093/rof/rfag057",
+   "doi": "10.1093/rof/rfag057"
+  },
+  {
+   "j": "RFS",
+   "t": "The Development of Domestic Bond Markets",
+   "d": "2026-12-03",
+   "a": "Capital Structure",
+   "th": [],
+   "au": "Amanda Dos Santos",
+   "ab": "This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets mature and government debt levels rise, complementarity shifts to substitution.",
+   "url": "https://doi.org/10.1093/rfs/hhag103",
+   "doi": "10.1093/rfs/hhag103"
+  },
+  {
+   "j": "RCFS",
+   "t": "Strategic Misreporting and Investment Distortions: How Agency Costs Shape Project Selection and Timing",
+   "d": "2026-12-03",
+   "a": "Investment",
+   "th": [],
+   "au": "David C Webb",
+   "ab": "This paper develops a dynamic model of corporate investment in which strategic misreporting limits pledgable income and ties the choice and timing of projects to leverage. A firm may rationally undertake a lower-net-present-value (NPV) project first when faster cash generation reduces leverage sooner and shortens the period over which agency costs bind by enough to outweigh the NPV gap. The model also shows that debt overhang can delay growth-option exercise and that the entrepreneur’s marginal value of capital carries a historically-dependent agency premium, and it gives sufficient conditions for dividend payment. It yields new empirical predictions. (JEL D86, G30, G31, G32)",
+   "url": "https://doi.org/10.1093/rcfs/cfag035",
+   "doi": "10.1093/rcfs/cfag035"
+  },
+  {
+   "j": "MS",
+   "t": "Central Bank Digital Currency and Banking Choices",
+   "d": "2026-12-03",
+   "a": "Banking & Credit",
+   "th": [
+    "crypto"
+   ],
+   "au": "Jiaqi Li, Andrew Usher, Yu Zhu",
+   "ab": "How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise adoption and surplus more for rural households, whereas remuneration matters more for high-income…",
+   "url": "https://doi.org/10.1287/mnsc.2025.02581",
+   "doi": "10.1287/mnsc.2025.02581"
+  },
+  {
+   "j": "JF",
+   "t": "Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy",
+   "d": "2026-12-03",
+   "a": "Banking & Credit",
+   "th": [
+    "climate",
+    "esg"
+   ],
+   "au": "MARTIN OEHMKE, MARCUS M. OPP",
+   "ab": "We study bank capital requirements as a tool to address climate‐related financial risks and carbon externalities. An increase in capital requirements for high‐emitting firms can reduce lending to clean firms. Such crowding out can occur even under optimal prudential policy when high‐emitting firms become riskier due to increased transition risk. Using capital requirements to reduce carbon externalities may require sacrificing financial stability or prove altogether ineffective. However, capital requirements can play an indirect role by making environmental policy credible. Our model can be applied in any setting in which a capital regulator considers both credit risk and credit allocation.",
+   "url": "https://doi.org/10.1111/jofi.70104",
+   "doi": "10.1111/jofi.70104"
+  },
+  {
+   "j": "JF",
+   "t": "Making Money",
+   "d": "2026-12-03",
+   "a": "General",
+   "th": [
+    "crypto"
+   ],
+   "au": "GARY B. GORTON, CHASE P. ROSS, SHARON Y. ROSS",
+   "ab": "It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low, and often negative, convenience yields. We show that four forces help them command a larger convenience yield, namely, aggregate factors, reputation, technology, and dollar demand. Coin‐specific variation in these forces has become increasingly important, helping explain why some stablecoins gain wider adoption.",
+   "url": "https://doi.org/10.1111/jofi.70105",
+   "doi": "10.1111/jofi.70105"
+  },
+  {
+   "j": "JBF",
+   "t": "Heterogeneous beliefs about rare disaster probability: Implications for the equity term structure",
+   "d": "2026-12-03",
+   "a": "General",
+   "th": [],
+   "au": "Hamilton Galindo Gil",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107875",
+   "doi": "10.1016/j.jbankfin.2026.107875"
+  },
+  {
+   "j": "JBF",
+   "t": "Persistent and transitory components of monetary policy uncertainty: Implications for bond return prediction",
+   "d": "2026-12-03",
+   "a": "Capital Structure",
+   "th": [
+    "geo"
+   ],
+   "au": "Deshui Yu, Ximing Yin",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107874",
+   "doi": "10.1016/j.jbankfin.2026.107874"
+  },
+  {
+   "j": "JFE",
+   "t": "Corporate bond flipping",
+   "d": "2026-12-02",
+   "a": "Capital Structure",
+   "th": [],
+   "au": "Stanislava Nikolova, Liying Wang",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104414",
+   "doi": "10.1016/j.jfineco.2026.104414"
+  },
+  {
+   "j": "JBF",
+   "t": "Customer order-flow persistence in corporate bonds — Bond-level trading and issuer-level return predictability",
+   "d": "2026-12-02",
+   "a": "Capital Structure",
+   "th": [],
+   "au": "George Chalamandaris, Katerina Katsarou, Andrianos Tsekrekos",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107879",
+   "doi": "10.1016/j.jbankfin.2026.107879"
+  },
+  {
+   "j": "MS",
+   "t": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+   "d": "2026-12-01",
+   "a": "Capital Structure",
+   "th": [
+    "geo"
+   ],
+   "au": "Christina Patterson, Jonathan B. Petkun, William Skimmyhorn",
+   "ab": "Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data…",
+   "url": "https://doi.org/10.1287/mnsc.2025.03138",
+   "doi": "10.1287/mnsc.2025.03138"
+  },
+  {
+   "j": "MS",
+   "t": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+   "d": "2026-12-01",
+   "a": "General",
+   "th": [
+    "ai"
+   ],
+   "au": "Jiayi Lai, Liang Xu, Xin Fang, Tinglong Dai",
+   "ab": "Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can…",
+   "url": "https://doi.org/10.1287/mnsc.2024.08402",
+   "doi": "10.1287/mnsc.2024.08402"
+  },
+  {
+   "j": "JFI",
+   "t": "Regulation and the funding of new ventures",
+   "d": "2026-12-01",
+   "a": "General",
+   "th": [],
+   "au": "Matteo Aquilina, Giulio Cornelli, Marina Sanchez del Villar",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jfi.2026.101247",
+   "doi": "10.1016/j.jfi.2026.101247"
+  },
+  {
+   "j": "JFE",
+   "t": "FinTech lending to borrowers with no credit history",
+   "d": "2026-12-01",
+   "a": "Banking & Credit",
+   "th": [
+    "ai"
+   ],
+   "au": "Laura Chioda, Paul Gertler, Sean Higgins, Paolina C. Medina",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104413",
+   "doi": "10.1016/j.jfineco.2026.104413"
+  },
+  {
+   "j": "JFE",
+   "t": "Market power in small business lending: A two-dimensional bunching approach",
+   "d": "2026-12-01",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Natalie Cox, Ernest Liu, Daniel Morrison, Sergio A. Cristovao Nascimento",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104416",
+   "doi": "10.1016/j.jfineco.2026.104416"
+  },
+  {
+   "j": "JBF",
+   "t": "The effect of firm subsidies on credit markets",
+   "d": "2026-12-01",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "Aleksandr Kazakov, Michael Koetter, Mirko Titze, Lena Tonzer",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jbankfin.2026.107872",
+   "doi": "10.1016/j.jbankfin.2026.107872"
+  },
+  {
+   "j": "MS",
+   "t": "Data-Innovation Complementarity and Firm Growth",
+   "d": "2026-11-30",
+   "a": "Investment",
+   "th": [
+    "cyber"
+   ],
+   "au": "Anastassia Fedyk, Orlando Gomes, Roxana Mihet, Kumar Rishabh",
+   "ab": "Data are productive only when firms possess the complementary capabilities needed to secure, process, and redeploy them across activities. We study one such capability: data-innovation complementarity, defined as the extent to which data-security specialists are embedded in a firm’s nonsecurity R&D teams. Using inventor-level patent data, we measure this integration and exploit staggered adoption of U.S. Data Breach Notification Laws, which raise the cost of mishandling personal data. High-complementarity firms respond by increasing patenting, including product, process, and AI innovation, and largely avoid the postregulatory contraction in assets and market value observed among…",
+   "url": "https://doi.org/10.1287/mnsc.2025.05255",
+   "doi": "10.1287/mnsc.2025.05255"
+  },
+  {
+   "j": "JF",
+   "t": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
+   "d": "2026-11-30",
+   "a": "Banking & Credit",
+   "th": [],
+   "au": "SHANE BYRNE, KENNETH DEVINE, MICHAEL KING, YVONNE MCCARTHY, CHRISTOPHER PALMER",
+   "ab": "We test whether targeted communication can reduce attention frictions that inhibit monetary policy transmission to the household sector. Analyzing a field experiment with 12,000 Irish households, we find that the most effective reminder letter and disclosure treatment increases refinancing by 76%, from 8.9% to 15.7%, in contrast to small effects of disclosure design alone. Extending a model of inattentive financial decision‐making with experimental treatment effects, we estimate reminders increase borrower attentiveness by over 60%. Our results illustrate that direct communication can stimulate borrower consumption even when policy rates are constrained by a lower bound or set in a monetary…",
+   "url": "https://doi.org/10.1111/jofi.70102",
+   "doi": "10.1111/jofi.70102"
+  },
+  {
+   "j": "JCF",
+   "t": "Does market disagreement stifle corporate innovation?",
+   "d": "2026-11-30",
+   "a": "Investment",
+   "th": [],
+   "au": "Dongxing Jia, Kai Wu, Ting Yang, Yue Zhang",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103108",
+   "doi": "10.1016/j.jcorpfin.2026.103108"
+  },
+  {
+   "j": "JCF",
+   "t": "More robots, lower cost of equity",
+   "d": "2026-11-30",
+   "a": "Valuation",
+   "th": [
+    "ai"
+   ],
+   "au": "Thomas Conlon, John Cotter, Baris Ince",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103112",
+   "doi": "10.1016/j.jcorpfin.2026.103112"
+  },
+  {
+   "j": "JCF",
+   "t": "State-owned enterprises spillover under imperfect competition",
+   "d": "2026-11-30",
+   "a": "General",
+   "th": [],
+   "au": "Di Yan, Halit Gonenc, Abe de Jong",
+   "ab": "",
+   "url": "https://doi.org/10.1016/j.jcorpfin.2026.103117",
+   "doi": "10.1016/j.jcorpfin.2026.103117"
+  },
+  {
+   "j": "CGIR",
+   "t": "Sustainable Institutional Ownership and Sustainable Supply Chain Practices: European Evidence",
+   "d": "2026-11-30",
+   "a": "Governance",
+   "th": [
+    "supply",
+    "esg"
+   ],
+   "au": "Finn Jonas Bongert, Birger Raasch",
+   "ab": "Research Question/Issue We examine whether sustainable institutional ownership, proxied by UN Principles for Responsible Investment (PRI) signatory holdings, is associated with more extensive sustainable supply chain practices, and whether this association varies with the intensity and recognition of the monitoring problem. Research Findings/Insights Using panel data on 1911 European firms from 2006 to 2024, sustainable institutional ownership is associated with more extensive sustainable supply chain practices, mainly in the environmental dimension. Holdings by early signatories, whose timing reveals recognition of the monitoring problem, carry the association, while late signatories do…",
+   "url": "https://doi.org/10.1111/corg.70070",
+   "doi": "10.1111/corg.70070"
+  }
+ ],
+ "nber": [],
+ "ssrn": [
+  {
+   "j": "SSRN",
+   "t": "Are jobs for boys invariably true? An exploration of the director labor market after mergers and acquisitions",
+   "d": "2026-12-09",
+   "a": "Governance",
+   "th": [],
+   "au": "Xiaohu Guo, Luqi Xu, Lukai Yang",
+   "ab": "Using merger and acquisitions (M&A) as a shock to the director supply, we examine the gender differences in director labor market outcomes. We find that target firms' female directors obtain more board seats than their male counterparts in the next three consecutive years after M&A. Interestingly, such a phenomenon only applies to directorships in public firms but not in private firms. Furthermore, we show that gender gaps in the director labor market are not due to gender differences in directors' experience and qualifications but are attributable to the increased demand for female directors. Finally, our findings reveal that the quality of merger deals also matters as we observe an…",
+   "url": "https://doi.org/10.2139/ssrn.7769939",
+   "doi": "10.2139/ssrn.7769939"
+  }
+ ],
+ "source_health": {
+  "nber": {
+   "status": "ok",
+   "source": "repo NBER CF cache + Crossref",
+   "cache_refreshed": "2026-12-16",
+   "cache_age_days": 0,
+   "candidates": 18,
+   "metadata_checked": 7,
+   "unresolved": 11,
+   "caught_up": 0,
+   "kept": 0
+  },
+  "ssrn": {
+   "status": "ok",
+   "source": "Crossref DOI prefix 10.2139",
+   "total_available": 6270,
+   "raw_rows": 6270,
+   "complete": true,
+   "keyword_matches": 1,
+   "title_duplicates_removed": 0,
+   "post_dedup_matches": 1,
+   "kept": 1,
+   "dropped_by_cap": 0,
+   "deduped_against_nber": 0
+  }
+ }
+}

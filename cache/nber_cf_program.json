@@ -2,10 +2,58 @@
  "program_code": "CF",
  "source": "NBER Corporate Finance program listing",
  "source_url": "https://www.nber.org/programs-projects/programs-working-groups/corporate-finance",
- "refreshed": "2026-12-02",
- "coverage_through": "2026-11",
+ "refreshed": "2026-12-16",
+ "coverage_through": "2026-12",
  "note": "Refreshed automatically by scripts/refresh_nber_cache.py from NBER's own program listing (the JSON feed behind the program page). data.nber.org blocks GitHub runners; this endpoint does not.",
  "papers": [
+  {
+   "wp": "w36143",
+   "issue_month": "2026-12",
+   "title": "Finance and the Politics of Corporate Externalities",
+   "authors": "Nadya Malenko"
+  },
+  {
+   "wp": "w36135",
+   "issue_month": "2026-12",
+   "title": "Him Too? Analyzing the Effects of Epstein Connections",
+   "authors": "Marina Gertsberg, Michaela Pagel & Ekaterina Volkova"
+  },
+  {
+   "wp": "w36125",
+   "issue_month": "2026-12",
+   "title": "Cross-asset Risk Allocation of Dealer Banks",
+   "authors": "Falk Bräuning, Wenxin Du & Hillary Stein"
+  },
+  {
+   "wp": "w36116",
+   "issue_month": "2026-12",
+   "title": "Human Capital Circulation among Israelis: Evidence from LinkedIn",
+   "authors": "Itai Ater, Paul Gompers, Zak Hirsch & Jonah Weiniger"
+  },
+  {
+   "wp": "w36114",
+   "issue_month": "2026-12",
+   "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+   "authors": "Paul Gompers, Will Gornall, Steven N. Kaplan & Ilya A. Strebulaev"
+  },
+  {
+   "wp": "w36108",
+   "issue_month": "2026-12",
+   "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
+   "authors": "Yusuke Kuroishi, Cameron LaPoint & Yuhei Miyauchi"
+  },
+  {
+   "wp": "w36099",
+   "issue_month": "2026-12",
+   "title": "The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda",
+   "authors": "Lasse Brune, Kim Fe Cramer, Dean Karlan, Natalia Seimel & Christopher R. Udry"
+  },
+  {
+   "wp": "w36089",
+   "issue_month": "2026-12",
+   "title": "Structural Macroeconomics with AI Agents",
+   "authors": "Antonio Coppola & Andreas Schaab"
+  },
   {
    "wp": "w36067",
    "issue_month": "2026-11",
@@ -283,5 +331,5 @@
    "authors": "Murillo Campello, Angela Gallo, Lira Mota & Tammaro Terracciano"
   }
  ],
- "coverage_checked_through": "2026-12-02"
+ "coverage_checked_through": "2026-12-16"
 }
