@@ -2,10 +2,64 @@
  "program_code": "CF",
  "source": "NBER Corporate Finance program listing",
  "source_url": "https://www.nber.org/programs-projects/programs-working-groups/corporate-finance",
- "refreshed": "2026-12-16",
+ "refreshed": "2027-01-01",
  "coverage_through": "2026-12",
  "note": "Refreshed automatically by scripts/refresh_nber_cache.py from NBER's own program listing (the JSON feed behind the program page). data.nber.org blocks GitHub runners; this endpoint does not.",
  "papers": [
+  {
+   "wp": "w36202",
+   "issue_month": "2026-12",
+   "title": "Breaking with Shareholder Primacy: VC Investment in PBCs",
+   "authors": "Jun Chen & Filippo Mezzanotti"
+  },
+  {
+   "wp": "w36199",
+   "issue_month": "2026-12",
+   "title": "Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in",
+   "authors": "Jason R. Donaldson, Giorgia Piacentino & Xiaobo Yu"
+  },
+  {
+   "wp": "w36195",
+   "issue_month": "2026-12",
+   "title": "Investment Tournaments",
+   "authors": "Efraim Benmelech, Nicolas Crouzet & Janice C. Eberly"
+  },
+  {
+   "wp": "w36193",
+   "issue_month": "2026-12",
+   "title": "Financial Statement Analysis",
+   "authors": "Itzhak Ben-David & Alex Chinco"
+  },
+  {
+   "wp": "w36187",
+   "issue_month": "2026-12",
+   "title": "Financial Liberalizations, Booms, and Crashes",
+   "authors": "Maximilian Grimm, Moritz Schularick & Emil Verner"
+  },
+  {
+   "wp": "w36180",
+   "issue_month": "2026-12",
+   "title": "Data-Center Backlash and Political Risk to the AI Build-Out",
+   "authors": "Junho Choi & Harrison Hong"
+  },
+  {
+   "wp": "w36177",
+   "issue_month": "2026-12",
+   "title": "What Do Certifications Certify?",
+   "authors": "Mark L. Egan, Gregor Matvos, Amit Seru & Hanbin Yang"
+  },
+  {
+   "wp": "w36162",
+   "issue_month": "2026-12",
+   "title": "Regulatory Capability and FinTech Innovation",
+   "authors": "Murillo Campello, Lin William Cong & Diemo Dietrich"
+  },
+  {
+   "wp": "w36160",
+   "issue_month": "2026-12",
+   "title": "A Theory of Complexity Aversion",
+   "authors": "Xavier Gabaix"
+  },
   {
    "wp": "w36143",
    "issue_month": "2026-12",
@@ -233,103 +287,7 @@
    "issue_month": "2026-09",
    "title": "Loan Rates as Incentive Instruments",
    "authors": "Kinda Cheryl Hachem"
-  },
-  {
-   "wp": "w35684",
-   "issue_month": "2026-08",
-   "title": "Canaries in the Gold Mine: Early Productivity Gains from Artificial Intelligence Creating Organization Capital",
-   "authors": "Tania Babina, Alex X. He & Renhao Jiang"
-  },
-  {
-   "wp": "w35678",
-   "issue_month": "2026-08",
-   "title": "Smart Contracting in Network Markets",
-   "authors": "Darrell Duffie & Chaojun Wang"
-  },
-  {
-   "wp": "w35665",
-   "issue_month": "2026-08",
-   "title": "Democratizing Private Markets: Equilibrium Predictions",
-   "authors": "Lubos Pastor, Robert F. Stambaugh & Lucian A. Taylor"
-  },
-  {
-   "wp": "w35655",
-   "issue_month": "2026-08",
-   "title": "Crypto Capture of Foreign Aid",
-   "authors": "Sumit Agarwal, Peiyi Jin, Eswar S. Prasad & Daniel Rabetti"
-  },
-  {
-   "wp": "w35641",
-   "issue_month": "2026-08",
-   "title": "Benchmark Mineability and the Financing of AI Innovation",
-   "authors": "Alex Chan"
-  },
-  {
-   "wp": "w35638",
-   "issue_month": "2026-08",
-   "title": "Tracing the Impact of Payment Convenience on Deposits: Evidence from Depositor Activeness",
-   "authors": "Xu Lu, Yang Song & Yao Zeng"
-  },
-  {
-   "wp": "w35617",
-   "issue_month": "2026-08",
-   "title": "The Cov-lite Liquidity Advantage, Regulatory Pressures, and the Evolution of the Leveraged Loan Market",
-   "authors": "Robert Prilmeier & René M. Stulz"
-  },
-  {
-   "wp": "w35607",
-   "issue_month": "2026-08",
-   "title": "Credit Card Banking",
-   "authors": "Itamar Drechsler, Hyeyoon Jung, Weiyu Peng, Dominik Supera & Guanyu Zhou"
-  },
-  {
-   "wp": "w35605",
-   "issue_month": "2026-08",
-   "title": "Search and Negotiation with Biased Beliefs in Consumer Credit Markets",
-   "authors": "Erik Berwart, Sean K. Higgins, Sheisha Kulkarni & Santiago Truffa"
-  },
-  {
-   "wp": "w35593",
-   "issue_month": "2026-08",
-   "title": "More Frequent Than You Think: Revisiting Capital Structure Adjustment",
-   "authors": "Zhiguo He, Peter M. DeMarzo & Qiping Xu"
-  },
-  {
-   "wp": "w35579",
-   "issue_month": "2026-08",
-   "title": "Common Risk Factors in the Returns on Stocks, Bonds (and Options), Redux",
-   "authors": "Zhongtian Chen, Nikolai Roussanov, Xiaoliang Wang & Dongchen Zou"
-  },
-  {
-   "wp": "w35578",
-   "issue_month": "2026-08",
-   "title": "Reconstructing a Century of U.S. Corporate Bonds: Credit Risk in Historical Perspective",
-   "authors": "Mohammad Ghaderi, Sébastien Plante, Nikolai Roussanov & Sang Byung Seo"
-  },
-  {
-   "wp": "w35577",
-   "issue_month": "2026-08",
-   "title": "The Value Gap: Europe Cannot Scale",
-   "authors": "Bo Becker, Efraim Benmelech & Joao Monteiro"
-  },
-  {
-   "wp": "w35565",
-   "issue_month": "2026-08",
-   "title": "Common Ownership and Collusion",
-   "authors": "Vincent Abraham, Florian Ederer & Catarina Marvao"
-  },
-  {
-   "wp": "w35562",
-   "issue_month": "2026-08",
-   "title": "Monetary Policy in Mandarin Capitalism",
-   "authors": "Jeffery (Jinfan) Chang & Wei Xiong"
-  },
-  {
-   "wp": "w35557",
-   "issue_month": "2026-08",
-   "title": "Demand for Safety in the Crypto Ecosystem",
-   "authors": "Murillo Campello, Angela Gallo, Lira Mota & Tammaro Terracciano"
   }
  ],
- "coverage_checked_through": "2026-12-16"
+ "coverage_checked_through": "2027-01-01"
 }
